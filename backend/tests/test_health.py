@@ -1,5 +1,5 @@
 import pytest
-from backend.run import app
+from run import app
 
 
 def test_health_check():
